@@ -50,6 +50,9 @@
 ### GitHub at a glance
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Kavee-ginty&show_icons=true&theme=tokyonight&hide_border=true" alt="Kaveesha's GitHub stats" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kavee-ginty/Kavee-ginty/output/github-stats-dark.svg" />
+    <img height="165" src="https://raw.githubusercontent.com/Kavee-ginty/Kavee-ginty/output/github-stats-light.svg" alt="Kaveesha's GitHub stats" />
+  </picture>
   <img height="165" src="https://streak-stats.demolab.com?user=Kavee-ginty&theme=tokyonight&hide_border=true" alt="Kaveesha's GitHub contribution streak" />
 </div>
