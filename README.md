@@ -36,6 +36,8 @@
 
 | Project | What it does |
 | --- | --- |
+| [**Omashu**](https://github.com/Kavee-ginty/Omashu) | A warehouse simulation that uses bio-inspired algorithms to recommend storage locations and plan pickup routes. |
+| [**PowerPoint Video Studio (PVS)**](https://github.com/Kavee-ginty/powerpoint-video-studio) | A Codex plugin that turns prompts into editable PowerPoint animations and exports them as MP4 videos. |
 | [**AirTrixx**](https://github.com/Kavee-ginty/AirTrixx) | A multi-device ESP32 and Python prototype for gesture-aware laptop control. |
 | **MediSync** (private) | An offline-first clinic management desktop app with SQLite, LAN access, and cloud synchronization. |
 | **NutriLens** (private) | A handheld plant nutrient deficiency diagnostic system combining leaf imagery, soil sensors, and offline AI inference. |
